@@ -15,6 +15,12 @@ something to point at. See [SECURITY.md](SECURITY.md#supported-versions).
 
 ### Changed
 
+- The module floor rises to Go 1.27, ahead of provin.oss's move to Go 1.27
+  for the standard library's `crypto/mldsa` (root contract
+  `e2e-harness-module-floor`: the harness rises first). The PDP stub image
+  builds on `golang:1.27-alpine`. A harness on Go 1.26 cannot build an oss
+  checkout that requires Go 1.27; Go 1.27 still builds one that requires
+  Go 1.26.
 - The supplychain scenario's payload-substitution probe (and the demo's)
   tampers the captured envelope as the `dplaax.pipeline.v1` `Envelope`
   message, through `google.golang.org/protobuf` (now a direct requirement),
