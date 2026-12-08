@@ -1,7 +1,7 @@
 # Allow-all PDP stub image for compose-runtime scenarios.
 # Build from the e2e repo root:
 #   docker build -t provin-line/pdpstub:local -f cmd/pdpstub/Dockerfile .
-FROM golang:1.26-alpine AS build
+FROM golang:1.27-alpine AS build
 WORKDIR /src
 COPY go.mod go.sum* ./
 RUN go mod download || true

@@ -1,6 +1,6 @@
 module github.com/provin-line/e2e
 
-go 1.26.0
+go 1.27.0
 
 replace github.com/provin-line/oss => ./repos/oss
 
